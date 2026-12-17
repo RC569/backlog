@@ -81,6 +81,7 @@
 | 2026/06/23 | Vince Staples | Big Fish Theory | 00:36:08 | Hip-Hop |  | Unplayed | Low |  |
 | 2026/06/28 | Boards of Canada | Inferno | 01:09:51 | Electronic | Downtempo, Hauntology | Unplayed | High |  |
 | 2026/06/30 | Boards of Canada | Music Has the Right to Children | 01:03:03 | Electronic | IDM | Unplayed | Medium |  |
+| 2026/07/22 | INTERNET CLUB | VANISHING VISION | 00:35:20 | Vaporwave | Ambient, Utopian Virtual, Synth Funk, MIDI Music  | Unplayed | Low |  |
 
 <!--
 | Date Added | Artist | Album | Length | Genre | Subgenre | Status | Priority | Notes |
